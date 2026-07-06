@@ -1,6 +1,6 @@
 ## Hi There! 👋
 
-I'm Rameen.  An Sophomore Computer Engineering Student.
+I'm Rameen,  A Sophomore Computer Engineering Student.
 
 I'm currently exploring the intersection of **technical architecture and programming**.  I thrive on the challenge of building complex, high-impact systems, with a keen interest on the immersive world of **game development**.
 
