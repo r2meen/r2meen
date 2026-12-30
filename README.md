@@ -1,10 +1,8 @@
-## Hi There! 👋
+I'm Rameen, A Computer Systems Engineering student based in Karachi.
 
-I'm Rameen,  A Sophomore Computer Engineering Student.
+Now in my sophomore year @ NED, I'm learning the craft of designing systems with both rigour and imagination, drawn to immersive worlds and thoughtfully engineered software where technical precision meets creative expression.
 
-I'm currently exploring the intersection of **technical architecture and programming**.  I thrive on the challenge of building complex, high-impact systems, with a keen interest on the immersive world of **game development**.
-
-To me, coding is just another form of storytelling—a place where rigorous logic meets the art of design. When I’m not pushing code, you’ll find me diving into: **Arts**, **History** and **Motorsports.**
+Beyond code, I find inspiration in art, history & motorsports.
 
 **Let’s connect!**
 
